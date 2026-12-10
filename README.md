@@ -16,6 +16,9 @@ ________________________________________<br>
 ________________________________________<br>
 # Network Topology Diagram
 (Insert your Packet Tracer screenshot showing R1—S1—PC1/PC2 and R2—S2—PC3/PC4, plus R1–R2 Serial link S0/0/0.)<br>
+
+<img width="690" height="341" alt="Screenshot 2026-12-10 161706" src="https://github.com/user-attachments/assets/eee4bd1a-8ad7-4c81-8b5b-fa4003fcee70" />
+
 ________________________________________<br>
 Addressing Table (from activity)<br>
 Device	Interface	IP Address	Subnet Mask	Default Gateway<br>
