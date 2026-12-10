@@ -112,9 +112,28 @@ ________________________________________<br>
 ________________________________________<br>
 # Output (Attach Screenshots)
 •	show ip interface brief on R1 and R2 (after configuration)<br>
+
+<img width="1818" height="512" alt="image" src="https://github.com/user-attachments/assets/a2f22c14-2240-4f9a-993a-5056060bee2a" />
+
+<img width="2188" height="447" alt="image" src="https://github.com/user-attachments/assets/de7caead-f7ae-4373-8cc7-caf746b331a7" />
+
 •	show ip route on R1 and R2<br>
+
+<img width="820" height="777" alt="Screenshot 2026-12-10 161814" src="https://github.com/user-attachments/assets/47963acf-6eda-4888-9957-248e0714b3e2" />
+
+
 •	Successful ping PC1 → PC4; R2 → PC2<br>
+
+<img width="645" height="213" alt="Screenshot 2026-12-10 161838" src="https://github.com/user-attachments/assets/f679404c-0425-4cd8-93cb-195b6f24f6fe" />
+
+<img width="836" height="135" alt="Screenshot 2026-12-10 161846" src="https://github.com/user-attachments/assets/4af4d518-3bd6-4972-adca-125a5d2b6165" />
+
 •	Interface up messages after no shutdown on each link <br>
+
+<img width="962" height="577" alt="Screenshot 2026-12-10 161904" src="https://github.com/user-attachments/assets/cd25dc01-34bf-4256-8f83-3788afe1d40a" />
+
+<img width="761" height="422" alt="Screenshot 2026-12-10 161914" src="https://github.com/user-attachments/assets/e24269a3-3f1e-45b7-83aa-f2c29bfa60a2" />
+
 ________________________________________<br>
 # Result
 R1 and R2 were configured with correct IPv4 addresses and interface descriptions, links were brought up, routing tables showed connected networks, and end-to-end connectivity between PCs across the WAN link was verified using pings. The configurations were saved to NVRAM for persistence.<br>
